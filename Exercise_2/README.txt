@@ -52,3 +52,20 @@ Final time: 0.023805 seconds
 αυτό που περιμένουμε κανονικά.
 
 Για την εκδοχή (ii):
+FIRST RUN WITH num_of_threads = 4 AND num_of_iterations = 1000000
+
+Shared variable expected value: 4000000
+Shared variable computed value: 4000000
+Final time: 0.426427 seconds
+
+SECOND RUN WITH SAME VALUES
+
+Shared variable expected value: 4000000
+Shared variable computed value: 4000000
+Final time: 0.440398 seconds
+
+THIRD RUN WITH SAME VALUES
+
+Shared variable expected value: 4000000
+Shared variable computed value: 4000000
+Final time: 0.428784 seconds
