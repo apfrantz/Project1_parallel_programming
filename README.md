@@ -1,2 +1,0 @@
-PARALLEL SHIT 
-Made it !!! 
