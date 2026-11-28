@@ -69,3 +69,44 @@ THIRD RUN WITH SAME VALUES
 Shared variable expected value: 4000000
 Shared variable computed value: 4000000
 Final time: 0.428784 seconds
+
+Για την εκδοχή (iii):
+USING __ATOMIC_SEQ_CST
+
+FIRST RUN WITH VALUES num_of_threads = 4 AND num_of_iterations = 1000000 
+
+Shared variable expected value: 4000000
+Shared variable computed value: 4000000
+Final time: 0.140133 seconds
+
+SECOND RUN WITH SAME VALUES
+
+Shared variable expected value: 4000000
+Shared variable computed value: 4000000
+Final time: 0.140609 seconds
+
+THIRD RUN WITH SAME VALUES
+
+Shared variable expected value: 4000000
+Shared variable computed value: 4000000
+Final time: 0.135282 seconds
+
+USING __ATOMIC_RELAXED
+
+FIRST RUN WITH VALUES num_of_threads = 4 AND num_of_iterations = 1000000 
+
+Shared variable expected value: 4000000
+Shared variable computed value: 4000000
+Final time: 0.153543 seconds
+
+SECOND RUN WITH SAME VALUES
+
+Shared variable expected value: 4000000
+Shared variable computed value: 4000000
+Final time: 0.137324 seconds
+
+THIRD RUN WITH SAME VALUES
+
+Shared variable expected value: 4000000
+Shared variable computed value: 4000000
+Final time: 0.146699 seconds
